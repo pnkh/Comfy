@@ -1,7 +1,7 @@
 {
     "version":  1,
-    "online":  false,
-    "endpoint":  "",
-    "updatedAt":  "2026-12-08T15:53:38.5018691Z",
+    "online":  true,
+    "endpoint":  "https://roulette-blond-beta-world.trycloudflare.com",
+    "updatedAt":  "2026-12-09T07:00:33.2259756Z",
     "source":  "Comfy Mobile Center"
 }
