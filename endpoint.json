@@ -1,7 +1,7 @@
 {
     "version":  1,
-    "online":  false,
-    "endpoint":  "",
-    "updatedAt":  "2026-12-11T08:02:02.6615512Z",
+    "online":  true,
+    "endpoint":  "https://restricted-ten-hosted-strategic.trycloudflare.com",
+    "updatedAt":  "2026-12-11T08:02:36.6928237Z",
     "source":  "Comfy Mobile Center"
 }
