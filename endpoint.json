@@ -1,7 +1,7 @@
 {
     "version":  1,
-    "online":  true,
-    "endpoint":  "https://bruce-role-caution-conduct.trycloudflare.com",
-    "updatedAt":  "2026-12-11T05:53:28.9011211Z",
+    "online":  false,
+    "endpoint":  "",
+    "updatedAt":  "2026-12-11T08:02:02.6615512Z",
     "source":  "Comfy Mobile Center"
 }
